@@ -1,0 +1,7 @@
+# fermipy products written by the PKS 2155-304 notebook
+data/*
+!data/PKS2155_PH00.fits
+!data/sc_pks2155_2008.fits
+!data/config_pks2155.yaml
+!data/gll_iem_v07_pks2155_cutout.fits
+!data/iso_P8R3_SOURCE_V3_v1.txt

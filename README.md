@@ -22,8 +22,8 @@ Cherenkov observations and of high-energy data analysis. The science analysis to
 chosen by/for the international Cherenkov Telescope Array Observatory [CTAO](https://www.ctao.org/), will be presented. 
 Lectures and hands-on sessions (beginners and experienced users) will take place on the workshop place.
 
-The used Gammapy version is **v2.1**.  See the installation page
-[here](https://docs.gammapy.org/2.1/getting-started/index.html#recommended-setup).
+The used Gammapy version is **v2.2**.  See the installation page
+[here](https://docs.gammapy.org/2.2/getting-started/index.html#recommended-setup).
 
 <a name="hands-on"></a>
 ## 2. Gammapy hands-on sessions (9h00-17h30)

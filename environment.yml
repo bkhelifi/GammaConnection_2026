@@ -1,0 +1,22 @@
+# Gamma Connection 2026 hands-on tutorials: one environment for both sessions
+#   1_Simple_3D_analysis : needs Gammapy only
+#   2_Joint_analysis     : needs Gammapy + fermipy + Fermitools (+ naima for one optional solution)
+#
+#   mamba env create -f environment.yml        (or: conda env create -f environment.yml)
+#   conda activate gammapy-2.2-gc2026
+#
+# See INSTALL.md in each tutorial folder for the data download and the checks.
+name: gammapy-2.2-gc2026
+channels:
+  - conda-forge        # first, as the Fermitools and fermipy install instructions require
+  - fermi
+dependencies:
+  - python=3.12
+  - gammapy=2.2
+  - iminuit            # the fit backend used by Gammapy
+  - fermitools         # Fermi Science Tools (gtselect, gtltcube, ...), joint tutorial only
+  - fermipy            # runs the Fermitools from one configuration file, joint tutorial only
+  - naima              # radiative models, RX J1713 solutions (optional task)
+  - jupyterlab
+  - ipykernel
+  - tqdm               # progress bars of `gammapy download datasets`
