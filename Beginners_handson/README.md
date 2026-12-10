@@ -25,7 +25,7 @@ Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, 
 ## Spectral Analysis (11h00/13h00)
 This lecture will also present the Data Structure and IRFs, the data reduction with background measurement in OFF regions, simple spectral modeling/fitting, confidence calculation, flux points extraction the flux points and upper limits computation, and the spectral model comparison.
 
-Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, Bologna) and **xxx**
+Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, Bologna)
 
 - Notebook : [directory](./SpectralAnalysis)
 
@@ -33,15 +33,20 @@ Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, B
 ## Simple 3D Source Analysis (14h00/15h30)
 This lecture will present the data reduction with Field of View (FoV) background, the exclusion mask, the source significance measurement, exploring fit results, morphology and spectral parameters.
 
-Prepared by David Green (CTAO, Bologna). Lecturers: David Green (CTAO, Bologna) and **xxx**
+Prepared by David Green (CTAO, Bologna). Lecturers: David Green (CTAO, Bologna)
 
 - Notebook : [directory](./3DAnalysis)
 
 <a name="sim"></a>
 ## Simulations (16h00/17h30)
-This lecture will present how to fake datasets and the full event wise simulations. **??detection, source size, systematics??**
 
-Prepared by **xxx**. Lecturers:  and **xxx**
+Prepared by Quentin Remy (IRAP-CNRS). Lecturers: Quentin Remy (IRAP-CNRS)
 
-- Notebook : [directory](./Simulations)
+This lecture will present how to fake datasets and the full event wise simulations.
+
+- Notebook : [Simulations_intro](./Simulations_intro.ipynb)
+
+This lecture will present how to evaluate source detectability and extension detectability for given observation durations.
+
+- Notebook : [Simulations_extended](./Simulations_extended.ipynb)
 
