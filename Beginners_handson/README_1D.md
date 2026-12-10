@@ -13,17 +13,9 @@ A beginner-friendly **2-hour hands-on tutorial** on one-dimensional gamma-ray sp
 
 ## Requirements
 
-- Python with **Gammapy 2.2**
+- Python with **Gammapy 2.2**, following this page for the installation: https://docs.gammapy.org/2.2/getting-started/index.html.
 - Jupyter Notebook or JupyterLab (recommended for the hands-on)
 - Public H.E.S.S. DL3 DR1 data, available in the [Gammapy datasets](https://docs.gammapy.org/2.2/getting-started/index.html)
-
-Example setup:
-
-```bash
-conda create -n gammapy-2.2 -c conda-forge gammapy=2.2 jupyterlab ipykernel requests
-conda activate gammapy-2.2
-gammapy download datasets
-```
 
 ## Running the tutorial
 

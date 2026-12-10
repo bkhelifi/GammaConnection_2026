@@ -27,7 +27,7 @@ This lecture will also present the Data Structure and IRFs, the data reduction w
 
 Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, Bologna) and **xxx**
 
-- Notebook : [directory](./SpectralAnalysis)
+- Notebook : [Spectral 1D Analysis](./Spectral_analysis_1D.ipynb)
 
 <a name="tdana"></a>
 ## Simple 3D Source Analysis (14h00/15h30)
