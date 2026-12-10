@@ -1,3 +1,7 @@
 # written when the notebook runs
 stacked_MapDataset.fits
 rxj1713_flux_points.fits
+
+# Jupyter and macOS files
+.ipynb_checkpoints/
+.DS_Store

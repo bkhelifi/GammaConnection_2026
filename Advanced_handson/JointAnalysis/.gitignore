@@ -5,3 +5,8 @@ data/*
 !data/config_pks2155.yaml
 !data/gll_iem_v07_pks2155_cutout.fits
 !data/iso_P8R3_SOURCE_V3_v1.txt
+!data/pks2155_fermi_dataset_precomputed.fits.gz
+
+# Jupyter and macOS files
+.ipynb_checkpoints/
+.DS_Store

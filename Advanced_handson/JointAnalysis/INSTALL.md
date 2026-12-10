@@ -2,7 +2,7 @@
 
 This tutorial needs **Gammapy 2.2**, **fermipy** and the **Fermitools** (Fermi Science Tools), plus the public Gammapy datasets. One environment, `gammapy-2.2-gc2026`, contains all of them and also serves the Simple 3D analysis tutorial.
 
-- `1_PKS2155_joint_gc2026.ipynb` and its solutions run fermipy and the Fermitools to prepare the Fermi-LAT data.
+- `1_PKS2155_joint_gc2026.ipynb` runs fermipy and the Fermitools to prepare the Fermi-LAT data (about 1 minute). This step is optional: with `RUN_FERMIPY = False` in its first cell, the notebook reads the same Fermi-LAT dataset, pre-computed, from `data/`, and needs only Gammapy. Its solutions notebook reuses the fermipy products if they exist and the pre-computed dataset otherwise.
 - `2_RXJ1713_joint_gc2026.ipynb` needs only Gammapy (the Fermi-LAT data come prepared); its solutions use fermipy for one task and `naima` for another (both in the environment).
 
 Supported systems: macOS (Apple Silicon and Intel) and Linux. On Windows, use WSL (Windows Subsystem for Linux) and follow the Linux steps inside it: the Fermitools do not run on Windows directly.
@@ -58,7 +58,7 @@ Alternatively, for the current terminal only (bash or zsh): `export GAMMAPY_DATA
 
 | Folder | Size | Contents |
 |---|---|---|
-| `data/` | about 8 MB as shipped | PKS 2155-304: the Fermi-LAT photon and spacecraft files (11 days), the fermipy configuration, the Galactic diffuse cutout and the isotropic template. Running the notebook adds the fermipy products here (about 60 MB). |
+| `data/` | about 10 MB as shipped | PKS 2155-304: the Fermi-LAT photon and spacecraft files (11 days), the fermipy configuration, the Galactic diffuse cutout, the isotropic template, and the Fermi-LAT `MapDataset` already prepared from them (`pks2155_fermi_dataset_precomputed.fits.gz`, used when `RUN_FERMIPY = False`). Running fermipy adds its products here (about 60 MB). |
 | `data_rxj/` | 18 MB | RX J1713.7-3946: the Fermi-LAT data (10 GeV – 1 TeV) prepared as four datasets, one per PSF event type, and as one dataset with all events (solutions); the Galactic diffuse cutout, the isotropic templates, and the two fermipy configurations that made them |
 | `images/` | 0.6 MB | screenshots of the LAT data server used in the PKS 2155-304 notebook |
 
@@ -81,3 +81,4 @@ Run time on a recent laptop (Apple M-series): PKS 2155-304 about 4–5 min (solu
 - **A Fermitool (`gtselect`, `gtirfs`, ...) aborts, or fermipy cannot find `FERMI_DIR` or `CALDB`**: the environment was not activated after the installation. Close JupyterLab, open a new terminal, `conda activate gammapy-2.2-gc2026`, start `jupyter lab` again.
 - **`ModuleNotFoundError: No module named 'fermipy'`** (or `gammapy`) in a notebook: JupyterLab was started from another environment, or before the installation. Same fix as above, and choose the kernel *Python 3 (ipykernel)*.
 - **The PKS 2155-304 notebook fails in the fermipy cell after an interrupted run**: run the cell again; it overwrites the products in `data/`.
+- **The Fermitools or fermipy do not work on your computer**: set `RUN_FERMIPY = False` in the first cell of the PKS 2155-304 notebook; the rest of the notebook then needs only Gammapy.
