@@ -19,7 +19,7 @@ This lecture will present the data analysis workflow, the used statistics, how c
 
 Prepared by Quentin Remy (IRAP-CNRS).
 
-- Notebook : [gammapy_in_depth]./gammapy_in_depth.ipynb)
+- Notebook : [gammapy_in_depth](./gammapy_in_depth.ipynb)
 
 <a name="join"></a>
 ## Joint Analysis (11h00/13h00)
