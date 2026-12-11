@@ -1,11 +1,9 @@
 # Hands-on sessions for the beginners
 
-The used Gammapy version will be the **v2.2**. See the installation page
-[here](https://docs.gammapy.org/2.2/getting-started/index.html#recommended-setup).
+The used Gammapy version will be the **v2.2**. Installation and data for all the beginners sessions:
+[INSTALL.md](./INSTALL.md) (based on the [Gammapy 2.2 installation page](https://docs.gammapy.org/2.2/getting-started/index.html#recommended-setup)).
 
-**Disclaimer**: still under construction!
-
-Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreeMap](https://www.openstreetmap.org/search?query=Alonso+de+C%C3%B3rdova+3107%2C+Santiago+de+Chile&zoom=19&minlon=2.3313519358634953&minlat=48.83244823194712&maxlon=2.336324751377106&maxlat=48.83413435118975#map=19/-33.399494/-70.600078&layers=N))
+Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreetMap](https://www.openstreetmap.org/search?query=Alonso+de+C%C3%B3rdova+3107%2C+Santiago+de+Chile&zoom=19&minlon=2.3313519358634953&minlat=48.83244823194712&maxlon=2.336324751377106&maxlat=48.83413435118975#map=19/-33.399494/-70.600078&layers=N))
 
 ## Table of contents
 
@@ -20,7 +18,11 @@ Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreeMap
 
 This lecture will also present the data analysis workflow.
 
+<<<<<<< HEAD
 Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (IFAE, Barcelona).
+=======
+Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (ICCUB-IEEC, Barcelona).
+>>>>>>> main
 
 - Link to the presentation : [slides](./GammaConnection_IntroGammapy.pdf)
 
@@ -28,7 +30,7 @@ Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, 
 
 ## Spectral Analysis (11h00/13h00)
 
-This lecture will also present the Data Structure and IRFs, the data reduction with background measurement in OFF regions, simple spectral modeling/fitting, confidence calculation, flux points extraction the flux points and upper limits computation, and the spectral model comparison.
+This lecture will also present the Data Structure and IRFs, the data reduction with background measurement in OFF regions, simple spectral modeling/fitting, confidence calculation, flux points and upper limits computation, and the spectral model comparison.
 
 Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, Bologna)
 
@@ -43,9 +45,9 @@ This lecture will present a 3D (spatial and spectral) analysis of the supernova 
 Prepared by David Green (CTAO, Bologna). Lecturers: David Green (CTAO, Bologna)
 
 - Notebook : [directory](./3DAnalysis) (`3D_analysis_gc2026.ipynb`, with worked solutions in `3D_analysis_gc2026_solutions.ipynb`)
-- Installation and data: [INSTALL.md](./3DAnalysis/INSTALL.md) (Gammapy v2.2 only; environment file [environment.yml](../environment.yml))
+- Installation and data: [INSTALL.md](./INSTALL.md) (Gammapy v2.2)
 
-<a name="sim"></a>
+<a name="simu"></a>
 
 ## Simulations (16h00/17h30)
 
