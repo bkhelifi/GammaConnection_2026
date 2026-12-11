@@ -18,11 +18,7 @@ Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreetMa
 
 This lecture will also present the data analysis workflow.
 
-<<<<<<< HEAD
 Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (IFAE, Barcelona).
-=======
-Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (ICCUB-IEEC, Barcelona).
->>>>>>> main
 
 - Link to the presentation : [slides](./GammaConnection_IntroGammapy.pdf)
 
