@@ -1,7 +1,7 @@
 # Hands-on sessions for the beginners
 
-The used Gammapy version will be the **v2.1**. See the installation page
-[here](https://docs.gammapy.org/2.1/getting-started/index.html#recommended-setup).
+The used Gammapy version will be the **v2.2**. See the installation page
+[here](https://docs.gammapy.org/2.2/getting-started/index.html#recommended-setup).
 
 **Disclaimer**: still under construction!
 
@@ -38,11 +38,12 @@ Prepared by Ivana Batković (CTAO, Bologna). Lecturers: Ivana Batković (CTAO, B
 
 ## Simple 3D Source Analysis (14h00/15h30)
 
-This lecture will present the data reduction with Field of View (FoV) background, the exclusion mask, the source significance measurement, exploring fit results, morphology and spectral parameters.
+This lecture will present a 3D (spatial and spectral) analysis of the supernova remnant RX J1713.7-3946 with the public H.E.S.S. data: the data reduction into a stacked map dataset with Field of View (FoV) background and an exclusion mask, counts, excess and significance maps, a 3D fit of a spatial and spectral model with its residuals and flux points, building a better model step by step (Gaussian or disk, power law or cutoff power law), and the same source seen by CTAO on a simulated dataset, compared with H.E.S.S.
 
 Prepared by David Green (CTAO, Bologna). Lecturers: David Green (CTAO, Bologna)
 
-- Notebook : [directory](./3DAnalysis)
+- Notebook : [directory](./3DAnalysis) (`3D_analysis_gc2026.ipynb`, with worked solutions in `3D_analysis_gc2026_solutions.ipynb`)
+- Installation and data: [INSTALL.md](./3DAnalysis/INSTALL.md) (Gammapy v2.2 only; environment file [environment.yml](../environment.yml))
 
 <a name="sim"></a>
 

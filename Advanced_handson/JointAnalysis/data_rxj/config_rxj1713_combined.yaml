@@ -1,0 +1,40 @@
+# Fermi-LAT data of RX J1713.7-3946 prepared as ONE dataset with all event types (no split by PSF type).
+data:
+  evfile : raw/events.lst              # list of the photon files (FT1) of the LAT data server query
+  scfile : raw/spacecraft_SC00.fits     # the spacecraft file (FT2)
+  # ltcube : raw/ltcube.fits            # optional, a precomputed livetime cube: it does not depend on the
+  #                                     # event type, so one cube serves both configurations
+
+binning:
+  roiwidth   : 8.0
+  binsz      : 0.02
+  binsperdec : 10
+  coordsys   : GAL
+  proj       : CAR
+  projtype   : WCS
+
+selection:
+  emin    : 3981.0717055349733
+  emax    : 2511886.4315095823
+  zmax    : 105
+  evclass : 256      # CLEAN
+  evtype  : 3        # FRONT + BACK: all events, no split by PSF type
+  tmin    : 239557417
+  tmax    : 783244462
+  filter  : 'DATA_QUAL>0 && LAT_CONFIG==1'
+  roicut  : 'no'
+  glon    : 347.3
+  glat    : -0.5
+
+gtlike:
+  edisp      : True
+  edisp_bins : 0
+  irfs       : 'P8R3_CLEAN_V3'
+
+model:
+  src_roiwidth : 10.0
+  galdiff : '$FERMI_DIR/refdata/fermi/galdiffuse/gll_iem_v07.fits'
+  isodiff : '$FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_CLEAN_V3_v1.txt'
+
+fileio:
+  outdir  : 'out_combined'

@@ -1,7 +1,7 @@
 # Hands-on sessions for the advanced users
 
-The used Gammapy version will be the **v2.1**. See the installation page
-[here](https://docs.gammapy.org/2.1/getting-started/index.html#recommended-setup).
+The used Gammapy version will be the **v2.2**. See the installation page
+[here](https://docs.gammapy.org/2.2/getting-started/index.html#recommended-setup).
 
 **Disclaimer**: still under construction!
 
@@ -23,11 +23,14 @@ Prepared by Quentin Remy (IRAP-CNRS).
 
 <a name="join"></a>
 ## Joint Analysis (11h00/13h00)
-This lecture will present a joint analyses with Fermi-LAT and H.E.S.S., reminding how to handle observations and IRFs, the safe and exclusion masks, the background fitting.
+This lecture will present joint analyses with Fermi-LAT and H.E.S.S.: one model fitted to datasets of different instruments, each with its own IRFs, masks and background. Two notebooks:
+1. **PKS 2155-304** (blazar): Fermi-LAT data prepared with fermipy from the LAT data server and a H.E.S.S. 1D spectrum, fitted jointly with an intrinsic spectrum × EBL absorption, from 0.2 GeV to a few TeV.
+2. **RX J1713.7-3946** (supernova remnant): a joint 3D fit of four Fermi-LAT datasets (one per PSF event type, 10 GeV – 1 TeV, in the Galactic plane with diffuse emission) and the H.E.S.S. map dataset, with one shared disk model, spectral model comparison and the GeV–TeV SED.
 
 Prepared by David Green (CTAO, Bologna).
 
-- Notebook : [directory](./JointAnalysis)
+- Notebooks : [directory](./JointAnalysis) (`1_PKS2155_joint_gc2026.ipynb` and `2_RXJ1713_joint_gc2026.ipynb`, each with worked solutions in `*_solutions.ipynb`)
+- Installation and data: [INSTALL.md](./JointAnalysis/INSTALL.md) (Gammapy v2.2 plus fermipy and the Fermitools; environment file [environment.yml](../environment.yml))
 
 <a name="tdana"></a>
 ## Complex 3D analysis with astrophysical model (14h00/15h30)

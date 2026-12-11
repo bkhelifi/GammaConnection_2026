@@ -1,0 +1,50 @@
+# fermipy configuration for PKS 2155-304 (Gamma Connection 2026): data preparation only.
+# Based on the example of the Gammapy 2.2 Fermi-LAT tutorial ($GAMMAPY_DATA/fermi-gc/config_fermipy_gc_example.yaml),
+# adapted to our data. For details, see https://fermipy.readthedocs.io/en/latest/config.html
+# Input paths are relative to the notebook folder. The outputs are written next to this file (in data/),
+# where Gammapy's FermipyDatasetsReader looks for them.
+
+data:
+  evfile : data/PKS2155_PH00.fits       # photon file from the LAT data server
+  scfile : data/sc_pks2155_2008.fits    # spacecraft file, cut to 26 Aug - 6 Sep 2008
+
+binning:
+  roiwidth   : 10.0      # 10 deg x 10 deg map
+  binsz      : 0.1       # deg
+  binsperdec : 8
+  coordsys   : CEL       # RA / Dec
+  proj       : CAR
+  projtype   : WCS
+
+selection :
+# gtselect parameters
+  emin    : 112.468      # MeV, TRUE energy for Gammapy: 200 MeV minus 2 bins (edisp_bins=2 in Gammapy)
+  emax    : 355656.0     # MeV, TRUE energy for Gammapy: 200 GeV plus 2 bins
+  zmax    : 90           # deg
+  evclass : 128          # SOURCE
+  evtype  : 3            # FRONT + BACK
+  tmin    : 241401601    # MET (s), 2008-08-26
+  tmax    : 242352001    # MET (s), 2008-09-06
+
+# gtmktime parameters
+  filter : 'DATA_QUAL>0 && LAT_CONFIG==1'
+  roicut : 'no'
+
+# ROI centre: PKS 2155-304
+  ra  : 329.7141
+  dec : -30.2251
+
+fileio:
+  logfile    : data/fermipy.log
+  usescratch : False
+
+gtlike:
+  edisp      : True
+  edisp_bins : 0         # DO NOT CHANGE: edisp_bins is handled by Gammapy
+  irfs       : 'P8R3_SOURCE_V3'
+
+model:
+  src_roiwidth : 15.0
+  galdiff  : '$FERMI_DIR/refdata/fermi/galdiffuse/gll_iem_v07.fits'
+  isodiff  : '$FERMI_DIR/refdata/fermi/galdiffuse/iso_P8R3_SOURCE_V3_v1.txt'
+  catalogs : ['4FGL-DR4']
