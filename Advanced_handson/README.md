@@ -40,7 +40,7 @@ Prepared by David Green (CTAO, Bologna).
 
 
 <a name="tdana"></a>
-## Joint analysis exercices solutions (14h00/14h45)
+## Joint analysis exercices solutions (14h00/15h00)
 This lecture will present solutions to the joint analysis excercises. 
 Prepared by David Green (CTAO, Bologna).
 
@@ -48,7 +48,7 @@ Prepared by David Green (CTAO, Bologna).
 - Notebook : [1_PKS2155_joint_gc2026](./JointAnalysis/2_RXJ1713_joint_gc2026_solutions.ipynb)
 
 
-## Joint analysis exercices solutions (14h45/15h30)
+## Custom machine-learned models (15h00/15h30)
 This lecture will present an example of machine-learning representation of physical models (Custom models, ML surrogate model training),
 
 Prepared by Quentin Remy (IRAP-CNRS, Toulous)
