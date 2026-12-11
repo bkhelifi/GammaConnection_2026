@@ -17,28 +17,43 @@ Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreeMap
 ## Features of the Gammapy Library (9h00/10h30)
 This lecture will present the core components of gammapy.
 
-Prepared by Quentin Remy (IRAP-CNRS).
+Prepared by Quentin Remy (IRAP-CNRS, Toulouse).
 
 - Notebook : [gammapy_in_depth](./gammapy_in_depth.ipynb)
 
 <a name="join"></a>
 ## Joint Analysis (11h00/13h00)
-This lecture will present joint analyses with Fermi-LAT and H.E.S.S.: one model fitted to datasets of different instruments, each with its own IRFs, masks and background. Two notebooks:
-1. **PKS 2155-304** (blazar): Fermi-LAT data prepared with fermipy from the LAT data server and a H.E.S.S. 1D spectrum, fitted jointly with an intrinsic spectrum × EBL absorption, from 0.2 GeV to a few TeV.
-2. **RX J1713.7-3946** (supernova remnant): a joint 3D fit of four Fermi-LAT datasets (one per PSF event type, 10 GeV – 1 TeV, in the Galactic plane with diffuse emission) and the H.E.S.S. map dataset, with one shared disk model, spectral model comparison and the GeV–TeV SED.
+
+This lecture will present joint analyses with Fermi-LAT and H.E.S.S.: one model fitted to datasets of different instruments, each with its own IRFs, masks and background. 
 
 Prepared by David Green (CTAO, Bologna).
 
-- Notebooks : [directory](./JointAnalysis) (`1_PKS2155_joint_gc2026.ipynb` and `2_RXJ1713_joint_gc2026.ipynb`, each with worked solutions in `*_solutions.ipynb`)
 - Installation and data: [INSTALL.md](./JointAnalysis/INSTALL.md) (Gammapy v2.2 plus fermipy and the Fermitools; environment file [environment.yml](../environment.yml))
 
+1. **PKS 2155-304** (blazar): Fermi-LAT data prepared with fermipy from the LAT data server and a H.E.S.S. 1D spectrum, fitted jointly with an intrinsic spectrum × EBL absorption, from 0.2 GeV to a few TeV.
+
+- Notebook : [1_PKS2155_joint_gc2026](./JointAnalysis/1_PKS2155_joint_gc2026.ipynb)
+
+2. **RX J1713.7-3946** (supernova remnant): a joint 3D fit of four Fermi-LAT datasets (one per PSF event type, 10 GeV – 1 TeV, in the Galactic plane with diffuse emission) and the H.E.S.S. map dataset, with one shared disk model, spectral model comparison and the GeV–TeV SED. Exercice include modelling astrophysical model with the Naima radiative library.
+
+- Notebook : [2_RXJ1713_joint_gc2026](./JointAnalysis/2_RXJ1713_joint_gc2026.ipynb)
+
+
 <a name="tdana"></a>
-## Complex 3D analysis with astrophysical model (14h00/15h30)
-This lecture will present a complex 3D analysis of a source within diffuse emission, modelising it with the Naima radiative library.
+## Joint analysis exercices solutions (14h00/14h45)
+This lecture will present solutions to the joint analysis excercises. 
+Prepared by David Green (CTAO, Bologna).
 
-Prepared by **??xxx??**.
+- Notebook : [1_PKS2155_joint_gc2026](./JointAnalysis/1_PKS2155_joint_gc2026_solutions.ipynb)
+- Notebook : [1_PKS2155_joint_gc2026](./JointAnalysis/2_RXJ1713_joint_gc2026_solutions.ipynb)
 
-- Notebook : [directory](./3DAnalysis)
+
+## Joint analysis exercices solutions (14h45/15h30)
+This lecture will present an example of machine-learning representation of physical models (Custom models, ML surrogate model training),
+
+Prepared by Quentin Remy (IRAP-CNRS, Toulous)
+
+- Notebook : [NaimaSurrogate](./NaimaSurrogate.ipynb)
 
 <a name="sys"></a>
 ## Systematics error handling (16h00/17h30)
