@@ -59,7 +59,7 @@ Prepared by Quentin Remy (IRAP-CNRS, Toulous)
 ## Systematics error handling (16h00/17h30)
 This lecture will present how to handle some systematic errors and how they impact the final results.
 
-Prepared by Arnau Aguasca-Cabot (ICCUB-IEEC, Barcolona).
+Prepared by Arnau Aguasca-Cabot (IFAE, Barcelona). Original notebook from the 3rd Cherenkov Astronomy Data School. Credit to Kirsty Feijen. 
 
-- Notebook : [directory](./Simulations)
+- Notebook : [directory](./systematics.ipynb)
 

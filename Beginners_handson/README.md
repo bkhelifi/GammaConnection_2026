@@ -18,7 +18,7 @@ Location: ESO offices, Alonso de Córdova 3107, Santiago de Chile ([OpenStreetMa
 
 This lecture will also present the data analysis workflow.
 
-Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (ICCUB-IEEC, Barcelona).
+Prepared by Lívia Silva Rocha (USP, São Paulo). Lecturers: Lívia Rocha (USP, São Paulo) and Arnau Aguasca-Cabot (IFAE, Barcelona).
 
 - Link to the presentation : [slides](./GammaConnection_IntroGammapy.pdf)
 
@@ -49,7 +49,7 @@ Prepared by David Green (CTAO, Bologna). Lecturers: David Green (CTAO, Bologna)
 
 Prepared by Quentin Remy (IRAP-CNRS). Lecturers: Quentin Remy (IRAP-CNRS)
 
-This lecture will present how to fake datasets and the full event wise simulations.
+This lecture will present how to fake datasets and the full event-wise simulations.
 
 - Notebook : [Simulations_intro](./Simulations_intro.ipynb)
 
